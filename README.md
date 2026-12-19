@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Workers AI](https://cloudflare.com)**  
-
-  Serverless edge AI inference platform running open-weight LLMs, vision, speech-to-text, and embedding models on GPUs distributed across Cloudflare's global Anycast network close to end users.
-
-
-
-- **[Together AI](https://together.ai)**  
-
-  Cloud AI acceleration platform offering ultra-fast serverless and dedicated inference endpoints for leading open-source models powered by FlashAttention and speculative decoding.
-
-
-
-- **[Fireworks AI](https://fireworks.ai)**  
-
-  High-speed generative AI inference engine delivering low-latency, high-throughput OpenAI-compatible APIs, function calling, structured JSON outputs, and fine-tuned LoRA serving.
-
-
-
-- **[Groq (GroqCloud)](https://groq.com)**  
-
-  Deterministic Language Processing Unit (LPU) inference cloud delivering industry-leading tokens-per-second throughput and sub-second time-to-first-token latency for real-time AI applications.
-
-
-
-- **[Replicate](https://replicate.com)**  
-
-  Developer-centric cloud API platform for running thousands of open-source image, video, audio, and language models on auto-scaling GPUs with pay-per-second billing.
-
-
-
-- **[Modal](https://modal.com)**  
-
-  Serverless Python cloud runtime enabling AI engineers to deploy custom inference containers, sub-second cold-start GPU endpoints, and parallel batch inference jobs effortlessly.
-
-
-
-- **[Baseten](https://baseten.co)**  
-
-  Production ML inference infrastructure platform featuring Truss packaging, TensorRT-LLM optimization, multi-cloud GPU routing, and sub-second autoscaling.
-
-
-
-- **[RunPod](https://runpod.io)**  
-
-  Distributed GPU cloud offering serverless autoscaling inference endpoints, FlashBoot rapid cold starts, and dedicated GPU pods for custom model serving.
-
-
-
-- **[Anyscale Endpoints](https://anyscale.com)**  
-
-  Managed LLM serving and distributed Ray Serve platform providing OpenAI-compatible inference APIs, multi-LoRA multiplexing, and scalable multi-node model deployment.
-
-
-
-- **[Hugging Face Inference Endpoints](https://huggingface.co)**  
-
-  Managed deployment service turning any model on the Hugging Face Hub into a secure, auto-scaling production API backed by TGI, vLLM, or TEI.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Cloudflare Workers AI](https://cloudflare.com)** | Serverless edge AI inference platform running open-weight LLMs, vision, speech-to-text, and embedding models on GPUs distributed across Cloudflare's global Anycast network. | Workers Paid plan ($5/mo base) + **$0.011 per 1,000 neurons** above free allowance | **Free Forever:** 10,000 neurons/day on Workers Free plan | **~$110B–$130B** Market Cap (NYSE: NET; ~$2.7B+ TTM rev) |
+| **[Baseten](https://baseten.co)** | Production ML inference infrastructure platform featuring Truss packaging, TensorRT-LLM optimization, multi-cloud GPU routing, and sub-second autoscaling. | Startup tier ($0/mo base) + per-minute GPU billing (e.g., A100/H100/B200) & per-million-token Model APIs | **Trial Only:** Initial starter credits for new workspaces (no perpetual free tier; startup program grants up to thousands in credits) | **$30B** Valuation (Series G; $600M+ ARR) |
+| **[Fireworks AI](https://fireworks.ai)** | High-speed generative AI inference engine delivering low-latency, high-throughput OpenAI-compatible APIs, function calling, structured JSON outputs, and fine-tuned LoRA serving. | Prepaid pay-as-you-go per 1M tokens (cached/uncached input & output) or per GPU-second/hour (H100/H200/B200) | **Trial Only:** Limited promotional/partner test credits (e.g., Fire Pass) for evaluation; no permanent free tier | **$17.5B** Valuation (Series D; $1B+ ARR) |
+| **[Modal](https://modal.com)** | Serverless Python cloud runtime enabling AI engineers to deploy custom inference containers, sub-second cold-start GPU endpoints, and parallel batch inference jobs. | Starter ($0/mo + per-second GPU/CPU compute); Team ($250/mo + compute) | **Free Forever:** **$30/month** in recurring free compute credits on Starter plan (up to 3 workspace seats) | **~$15.8B** Valuation (Series D; ~$1B ARR) |
+| **[Hugging Face Inference Endpoints](https://huggingface.co)** | Managed deployment service turning any model on the Hugging Face Hub into a secure, auto-scaling production API backed by TGI, vLLM, or TEI. | Dedicated GPU/CPU instances starting at **~$0.50/hr** (NVIDIA T4); PRO plan **$9/mo** | **Free Forever (Limited):** Hub & ZeroGPU Spaces remain free; **PRO ($9/mo)** includes $2/mo compute credits (no free tier for serverless Inference API) | **~$11.9B–$13B** Valuation (Nvidia acquisition deal; ~$150M ARR) |
+| **[Together AI](https://together.ai)** | Cloud AI acceleration platform offering ultra-fast serverless and dedicated inference endpoints for leading open-source models powered by FlashAttention and speculative decoding. | Pay-as-you-go per 1M tokens (serverless) or per GPU-hour (H100/H200/Blackwell) | **Trial Only:** Small introductory signup credit (~$5 historically); no permanent free tier | **$8.3B** Valuation (Series C; $1B+ ARR) |
+| **[Groq (GroqCloud)](https://groq.com)** | Deterministic Language Processing Unit (LPU) inference cloud delivering industry-leading tokens-per-second throughput and sub-second time-to-first-token latency. | Developer Plan ($0/mo base) starting at **$0.075 / 1M input** & **$0.30 / 1M output** tokens (GPT-OSS 20B); 50% off Batch/Caching | **Free Forever:** No credit card required; capped at **10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD** (varies by model) | **~$3.5B** Valuation (peak $6.9B; ~$90M+ rev) |
+| **[Anyscale Endpoints](https://anyscale.com)** | Managed LLM serving and distributed Ray Serve platform providing OpenAI-compatible inference APIs, multi-LoRA multiplexing, and scalable multi-node model deployment. | Metered consumption-based billing per instance-hour / GPU compute (T4, L4, A10G, A100/H-series) | **Trial Only:** **$100 in starting credits** for new accounts + $3–$5 sandbox template credits; no permanent free tier | **~$1B–$2.5B** Valuation (est. $100M–$300M rev) |
+| **[RunPod](https://runpod.io)** | Distributed GPU cloud offering serverless autoscaling inference endpoints, FlashBoot rapid cold starts, and dedicated GPU pods for custom model serving. | Per-second GPU billing starting at **$0.16–$0.27/hr** (RTX A5000 Community/Secure Cloud) up to $2.69–$3.99+/hr (H100); free egress | **No Free Tier:** Requires prepaid account balance (minimum 1 hour estimated compute to deploy); no standing free plan | **$1.0B** Valuation (Series A; $120M–$325M ARR) |
+| **[Replicate](https://replicate.com)** | Developer-centric cloud API platform for running thousands of open-source image, video, audio, and language models on auto-scaling GPUs with pay-per-second billing. | Pay-per-second GPU runtime (L40S, A100, H100) or flat per-output/token rate | **Trial Only:** Limited test runs on curated models before payment method is required (~$10 referral/promo credits historically); no permanent free tier | **$350M** Last VC Valuation (acquired by Cloudflare; ~$5M+ ARR) |
 
 
 
