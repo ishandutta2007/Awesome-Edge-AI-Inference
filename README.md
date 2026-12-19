@@ -51,90 +51,90 @@ The global **Edge AI** market is estimated at **$30B–$47B in 2026** (up from ~
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.
 
-- **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+- **[Ollama](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Developer-favorite local and edge LLM runtime bundling `llama.cpp` with a clean CLI, model registry, Modelfile packaging, and a drop-in local OpenAI-compatible REST API.
 
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** [![GitHub stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** [![GitHub_Stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
   Foundational C/C++ open-source inference engine enabling pure CPU, Apple Metal, CUDA, Vulkan, and SYCL execution of quantized GGUF models on laptops, servers, and edge devices.
 
-- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub_Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
   Flagship high-throughput, memory-efficient open-source LLM and VLM inference and serving engine featuring PagedAttention, continuous batching, speculative decoding, and an OpenAI-compatible server.
 
-- **[LiteLLM](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Open-source AI gateway and proxy server providing a unified OpenAI-compatible endpoint across self-hosted vLLM/Ollama edge nodes and cloud inference providers with automatic fallbacks.
 
-- **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** [![GitHub stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp?style=social&color=white)](https://github.com/ggml-org/whisper.cpp/stargazers)  
+- **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** [![GitHub_Stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp?style=social&color=white)](https://github.com/ggml-org/whisper.cpp/stargazers)  
   High-performance C/C++ port of OpenAI's Whisper automatic speech recognition model for real-time offline edge voice transcription.
 
-- **[LocalAI](https://github.com/mudler/LocalAI)** [![GitHub stars](https://img.shields.io/github/stars/mudler/LocalAI?style=social&color=white)](https://github.com/mudler/LocalAI/stargazers)  
+- **[LocalAI](https://github.com/mudler/LocalAI)** [![GitHub_Stars](https://img.shields.io/github/stars/mudler/LocalAI?style=social&color=white)](https://github.com/mudler/LocalAI/stargazers)  
   Self-hosted, community-driven drop-in replacement for OpenAI APIs supporting local text, image, audio, voice cloning, and embedding inference on consumer-grade CPUs and GPUs.
 
-- **[SGLang](https://github.com/sgl-project/sglang)** [![GitHub stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social&color=white)](https://github.com/sgl-project/sglang/stargazers)  
+- **[SGLang](https://github.com/sgl-project/sglang)** [![GitHub_Stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social&color=white)](https://github.com/sgl-project/sglang/stargazers)  
   Ultra-fast open-source serving framework for LLMs and VLMs featuring RadixAttention for automatic KV-cache reuse, zero-overhead CPU scheduling, and compressed finite-state machine structured outputs.
 
-- **[MLX & MLX-LM (Apple)](https://github.com/ml-explore/mlx)** [![GitHub stars](https://img.shields.io/github/stars/ml-explore/mlx?style=social&color=white)](https://github.com/ml-explore/mlx/stargazers)  
+- **[MLX & MLX-LM (Apple)](https://github.com/ml-explore/mlx)** [![GitHub_Stars](https://img.shields.io/github/stars/ml-explore/mlx?style=social&color=white)](https://github.com/ml-explore/mlx/stargazers)  
   Open-source array framework and LLM inference package engineered specifically for unified-memory Apple Silicon edge devices with native Metal acceleration.
 
-- **[llamafile](https://github.com/Mozilla-Ocho/llamafile)** [![GitHub stars](https://img.shields.io/github/stars/Mozilla-Ocho/llamafile?style=social&color=white)](https://github.com/Mozilla-Ocho/llamafile/stargazers)  
+- **[llamafile](https://github.com/Mozilla-Ocho/llamafile)** [![GitHub_Stars](https://img.shields.io/github/stars/Mozilla-Ocho/llamafile?style=social&color=white)](https://github.com/Mozilla-Ocho/llamafile/stargazers)  
   Distribute and run LLMs with a single-file executable combining `llama.cpp` and Cosmopolitan Libc across macOS, Windows, Linux, and BSD without installation.
 
-- **[ncnn (Tencent)](https://github.com/Tencent/ncnn)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/ncnn?style=social&color=white)](https://github.com/Tencent/ncnn/stargazers)  
+- **[ncnn (Tencent)](https://github.com/Tencent/ncnn)** [![GitHub_Stars](https://img.shields.io/github/stars/Tencent/ncnn?style=social&color=white)](https://github.com/Tencent/ncnn/stargazers)  
   Ultra-lightweight, dependency-free neural network inference computing framework optimized specifically for mobile ARM CPUs and Vulkan GPUs.
 
-- **[MLC LLM (Machine Learning Compilation)](https://github.com/mlc-ai/mlc-llm)** [![GitHub stars](https://img.shields.io/github/stars/mlc-ai/mlc-llm?style=social&color=white)](https://github.com/mlc-ai/mlc-llm/stargazers)  
+- **[MLC LLM (Machine Learning Compilation)](https://github.com/mlc-ai/mlc-llm)** [![GitHub_Stars](https://img.shields.io/github/stars/mlc-ai/mlc-llm?style=social&color=white)](https://github.com/mlc-ai/mlc-llm/stargazers)  
   Universal open-source ML compiler and high-performance deployment engine running LLMs natively across iOS, Android, WebGPU browsers, AMD/NVIDIA GPUs, and edge devices.
 
-- **[Candle (Hugging Face)](https://github.com/huggingface/candle)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/candle?style=social&color=white)](https://github.com/huggingface/candle/stargazers)  
+- **[Candle (Hugging Face)](https://github.com/huggingface/candle)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/candle?style=social&color=white)](https://github.com/huggingface/candle/stargazers)  
   Minimalist, zero-Python-overhead ML inference framework written in Rust enabling lightweight, single-binary serverless and WebAssembly edge AI deployments.
 
-- **[WebLLM (MLC AI)](https://github.com/mlc-ai/web-llm)** [![GitHub stars](https://img.shields.io/github/stars/mlc-ai/web-llm?style=social&color=white)](https://github.com/mlc-ai/web-llm/stargazers)  
+- **[WebLLM (MLC AI)](https://github.com/mlc-ai/web-llm)** [![GitHub_Stars](https://img.shields.io/github/stars/mlc-ai/web-llm?style=social&color=white)](https://github.com/mlc-ai/web-llm/stargazers)  
   High-performance in-browser LLM inference engine bringing hardware-accelerated WebGPU model execution and OpenAI-compatible APIs directly to client-side web applications.
 
-- **[MNN (Alibaba)](https://github.com/alibaba/MNN)** [![GitHub stars](https://img.shields.io/github/stars/alibaba/MNN?style=social&color=white)](https://github.com/alibaba/MNN/stargazers)  
+- **[MNN (Alibaba)](https://github.com/alibaba/MNN)** [![GitHub_Stars](https://img.shields.io/github/stars/alibaba/MNN?style=social&color=white)](https://github.com/alibaba/MNN/stargazers)  
   Blazing-fast, lightweight deep learning inference engine for mobile and embedded devices supporting quantized LLMs, multimodal models, and heterogeneous CPU/GPU/NPU execution.
 
-- **[Transformers.js (Hugging Face)](https://github.com/huggingface/transformers.js)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/transformers.js?style=social&color=white)](https://github.com/huggingface/transformers.js/stargazers)  
+- **[Transformers.js (Hugging Face)](https://github.com/huggingface/transformers.js)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/transformers.js?style=social&color=white)](https://github.com/huggingface/transformers.js/stargazers)  
   Open-source JavaScript library running transformer models directly inside web browsers and Node.js/Deno edge workers using ONNX Runtime Web and WebGPU with zero server roundtrips.
 
-- **[NVIDIA TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=social&color=white)](https://github.com/NVIDIA/TensorRT-LLM/stargazers)  
+- **[NVIDIA TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=social&color=white)](https://github.com/NVIDIA/TensorRT-LLM/stargazers)  
   High-performance open-source library compiling and optimizing LLMs with FP8/INT4 quantization, in-flight batching, and custom CUDA kernels for maximum GPU throughput.
 
-- **[OpenVINO Toolkit (Intel)](https://github.com/openvinotoolkit/openvino)** [![GitHub stars](https://img.shields.io/github/stars/openvinotoolkit/openvino?style=social&color=white)](https://github.com/openvinotoolkit/openvino/stargazers)  
+- **[OpenVINO Toolkit (Intel)](https://github.com/openvinotoolkit/openvino)** [![GitHub_Stars](https://img.shields.io/github/stars/openvinotoolkit/openvino?style=social&color=white)](https://github.com/openvinotoolkit/openvino/stargazers)  
   Open-source toolkit for optimizing and deploying deep learning and generative AI inference across edge CPUs, integrated GPUs, and Neural Processing Units (NPUs).
 
-- **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** [![GitHub stars](https://img.shields.io/github/stars/LostRuins/koboldcpp?style=social&color=white)](https://github.com/LostRuins/koboldcpp/stargazers)  
+- **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** [![GitHub_Stars](https://img.shields.io/github/stars/LostRuins/koboldcpp?style=social&color=white)](https://github.com/LostRuins/koboldcpp/stargazers)  
   Easy-to-use, single-executable AI text-generation software built on `llama.cpp` with a full web UI, OpenAI-compatible API, and hybrid CPU/GPU offloading.
 
-- **[NVIDIA Triton Inference Server](https://github.com/triton-inference-server/server)** [![GitHub stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
+- **[NVIDIA Triton Inference Server](https://github.com/triton-inference-server/server)** [![GitHub_Stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
   Enterprise open-source multi-framework inference serving software supporting TensorRT, PyTorch, ONNX Runtime, OpenVINO, and Python backends with dynamic batching and concurrent model execution.
 
-- **[Text Generation Inference (TGI - Hugging Face)](https://github.com/huggingface/text-generation-inference)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/text-generation-inference?style=social&color=white)](https://github.com/huggingface/text-generation-inference/stargazers)  
+- **[Text Generation Inference (TGI - Hugging Face)](https://github.com/huggingface/text-generation-inference)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/text-generation-inference?style=social&color=white)](https://github.com/huggingface/text-generation-inference/stargazers)  
   Production-grade open-source Rust and Python toolkit for deploying and serving large language models with tensor parallelism, token streaming, and OpenTelemetry tracing.
 
-- **[BentoML](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+- **[BentoML](https://github.com/bentoml/BentoML)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
   Open-source model serving framework allowing AI teams to package models, custom pre/post-processing logic, and adaptive batching into production-ready OCI containers.
 
-- **[KServe](https://github.com/kserve/kserve)** [![GitHub stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
+- **[KServe](https://github.com/kserve/kserve)** [![GitHub_Stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
   CNCF standard open-source model inference platform on Kubernetes providing serverless scale-to-zero autoscaling, canary rollouts, and standardized V2 inference protocols.
 
-- **[GPUStack](https://github.com/gpustack/gpustack)** [![GitHub stars](https://img.shields.io/github/stars/gpustack/gpustack?style=social&color=white)](https://github.com/gpustack/gpustack/stargazers)  
+- **[GPUStack](https://github.com/gpustack/gpustack)** [![GitHub_Stars](https://img.shields.io/github/stars/gpustack/gpustack?style=social&color=white)](https://github.com/gpustack/gpustack/stargazers)  
   Open-source GPU cluster manager for orchestrating distributed LLM and diffusion inference across heterogeneous edge and on-premises worker nodes.
 
-- **[ExecuTorch (PyTorch Edge)](https://github.com/pytorch/executorch)** [![GitHub stars](https://img.shields.io/github/stars/pytorch/executorch?style=social&color=white)](https://github.com/pytorch/executorch/stargazers)  
+- **[ExecuTorch (PyTorch Edge)](https://github.com/pytorch/executorch)** [![GitHub_Stars](https://img.shields.io/github/stars/pytorch/executorch?style=social&color=white)](https://github.com/pytorch/executorch/stargazers)  
   Official open-source PyTorch end-to-end solution for deploying generative AI and vision models natively onto resource-constrained mobile phones, microcontrollers, and edge NPUs.
 
-- **[Text Embeddings Inference (TEI - Hugging Face)](https://github.com/huggingface/text-embeddings-inference)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/text-embeddings-inference?style=social&color=white)](https://github.com/huggingface/text-embeddings-inference/stargazers)  
+- **[Text Embeddings Inference (TEI - Hugging Face)](https://github.com/huggingface/text-embeddings-inference)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/text-embeddings-inference?style=social&color=white)](https://github.com/huggingface/text-embeddings-inference/stargazers)  
   Blazing-fast open-source inference toolkit written in Rust dedicated to serving text embedding, reranking, and sequence classification models at extreme concurrency.
 
-- **[ExLlamaV2](https://github.com/turboderp-org/exllamav2)** [![GitHub stars](https://img.shields.io/github/stars/turboderp-org/exllamav2?style=social&color=white)](https://github.com/turboderp-org/exllamav2/stargazers)  
+- **[ExLlamaV2](https://github.com/turboderp-org/exllamav2)** [![GitHub_Stars](https://img.shields.io/github/stars/turboderp-org/exllamav2?style=social&color=white)](https://github.com/turboderp-org/exllamav2/stargazers)  
   Fast inference library for running quantized local LLMs on consumer NVIDIA GPUs using EXL2 variable-bitrate quantization.
 
-- **[LiteRT / TFLite (Google AI Edge)](https://github.com/google-ai-edge/LiteRT)** [![GitHub stars](https://img.shields.io/github/stars/google-ai-edge/LiteRT?style=social&color=white)](https://github.com/google-ai-edge/LiteRT/stargazers)  
+- **[LiteRT / TFLite (Google AI Edge)](https://github.com/google-ai-edge/LiteRT)** [![GitHub_Stars](https://img.shields.io/github/stars/google-ai-edge/LiteRT?style=social&color=white)](https://github.com/google-ai-edge/LiteRT/stargazers)  
   Google's next-generation on-device runtime for executing quantized neural networks across Android, iOS, and embedded Linux hardware.
 
-- **[ONNX Runtime (Microsoft)](https://github.com/microsoft/onnxruntime)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/onnxruntime?style=social&color=white)](https://github.com/microsoft/onnxruntime/stargazers)  
+- **[ONNX Runtime (Microsoft)](https://github.com/microsoft/onnxruntime)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/onnxruntime?style=social&color=white)](https://github.com/microsoft/onnxruntime/stargazers)  
   Cross-platform, high-performance open-source ML inference accelerator supporting hardware execution providers across NVIDIA CUDA/TensorRT, Intel OpenVINO, Qualcomm QNN, Apple CoreML, and WebGPU.
 
 ## ⭐ Star History
